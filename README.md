@@ -68,3 +68,28 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+
+Create the database (via Compass)
+
+Open MongoDB Compass.
+
+Create a database named IMS.
+
+Inside it, create a collection named products. 
+GitHub
+
+3) Start the backend (Terminal 1)
+cd Backend
+npm install
+npm run server
+
+
+The README says to use npm run server. If that ever fails, try npx nodemon or node index.js depending on the entry file. 
+GitHub
+
+4) Start the frontend (Terminal 2)
+cd Frontend/inventory_management_system
+npm install
+npm start
